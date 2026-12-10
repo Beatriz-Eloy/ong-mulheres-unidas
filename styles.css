@@ -1,0 +1,21 @@
+/* ONG Mulheres Unidas — styles.css
+ *
+ * Folha de estilos central do projeto.
+ * Aqui ficam layout, tipografia, cores e feedbacks visuais de validação.
+ * Na Experiência Prática 4, as cores foram centralizadas em variáveis CSS
+ * (:root) para suportar tema claro, escuro e alto contraste (WCAG 2.1 AA).
+ *
+ * Exemplo de tokens (ajustar conforme o design final):
+ * :root {
+ *   --bg-primary: #ffffff;
+ *   --text-primary: #212529;
+ *   --accent-color: #0056b3;
+ * }
+ * [data-theme="dark"] { --bg-primary: #121212; --text-primary: #f8f9fa; }
+ *
+ * Classes usadas pela validação em JS:
+ * .input-error  — borda vermelha no campo com erro
+ * .sucesso      — notificação verde de envio bem-sucedido
+ */
+
+/* TODO: escrever as regras de layout, tipografia e cores do site. */
